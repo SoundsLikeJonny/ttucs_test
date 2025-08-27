@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Python 3.12 (ttucs_test)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.12.3 WSL (Ubuntu): (/home/jonev/.virtualenvs/ttucs_test/bin/python)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.10.15 (sftp://jonny@35.188.80.229:22/home/jonny/.virtualenvs/ttucs_test/bin/python)" project-jdk-type="Python SDK" />
 </project>
